@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; media-src 'self' data: blob:">
+  <title>Weekly Check-in</title>
+  <meta name="description" content="Private weekly self-assessment. Data stays on this device.">
+  <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16181c" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Check-in">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <main id="app" tabindex="-1"><p class="loading">Loading…</p></main>
+  <nav id="tabs" aria-label="Main">
+    <a href="#/" data-tab="home"><span aria-hidden="true">⌂</span>Home</a>
+    <a href="#/trends" data-tab="trends"><span aria-hidden="true">∿</span>Trends</a>
+    <a href="#/history" data-tab="history"><span aria-hidden="true">☰</span>History</a>
+    <a href="#/events" data-tab="events"><span aria-hidden="true">◷</span>Events</a>
+    <a href="#/more" data-tab="more"><span aria-hidden="true">⋯</span>More</a>
+  </nav>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
